@@ -6,7 +6,7 @@
   "author": "Taza",
   "author_url": "https://taza.ae/",
   "source_url": "https://github.com/taza-ae/dubai-salik-peak-and-free",
-  "credit": "Taza (https://taza.ae/), “How much of Dubai’s peak toll did free trips offset?” v1.0.0. Data from Salik Company PJSC · results filed with Dubai Financial Market. https://github.com/taza-ae/dubai-salik-peak-and-free/releases/tag/v1.0.0",
+  "credit": "Taza (https://taza.ae/), “How much of Dubai’s peak toll did free trips offset?” v1.0.0. Data from Salik Company PJSC · results filed with Dubai Financial Market. https://doi.org/10.5281/zenodo.25669649",
   "provider": "Salik Company PJSC · results filed with Dubai Financial Market",
   "license": "CC BY 4.0",
   "terms": "https://github.com/taza-ae/dubai-salik-peak-and-free/blob/main/NOTICE.md",
@@ -25,7 +25,7 @@
   "html": "<iframe title=\"How much of Dubai’s peak toll did free trips offset?\" src=\"https://taza-ae-dubai-data-desk.static.hf.space/dubai-salik-peak-and-free/embed.html\" width=\"100%\" height=\"720\" loading=\"lazy\" style=\"border:0\"></iframe>",
   "inputs": "https://github.com/taza-ae/dubai-salik-peak-and-free/blob/main/METHOD.md",
   "headline": "Across Salik’s network in January–September 2026, zero-rate trips offset 57.3% of the extra AED 2 on peak trips relative to a flat AED 4. The same journeys would have cost about AED 132.6 million less at a flat rate, before VAT.",
-  "doi": null,
+  "doi": "https://doi.org/10.5281/zenodo.25669649",
   "interactive": "https://taza-ae-dubai-data-desk.static.hf.space/dubai-salik-peak-and-free/explore.html",
   "notebook": "https://github.com/taza-ae/dubai-salik-peak-and-free/blob/main/study.ipynb",
   "supplementary_tables": [
