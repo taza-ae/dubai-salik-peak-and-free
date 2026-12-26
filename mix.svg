@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="510" viewBox="0 0 1060 510" role="img" aria-labelledby="title desc"><title id="title">Where the toll money came from</title><desc id="desc">January–September 2026 · shares of classified trips and estimated base toll value</desc>
+<g font-family="Arial,Helvetica,sans-serif">
+<rect x="0.00" y="0.00" width="1060.00" height="510.00" fill="#ffffff"/>
+<rect x="40.00" y="28.00" width="52.00" height="6.00" fill="#bd4918"/>
+<text x="40.00" y="80.00" text-anchor="start" font-size="32" fill="#10293f" font-weight="700">Where the toll money came from</text>
+<text x="40.00" y="119.00" text-anchor="start" font-size="20" fill="#456077" font-weight="400">January–September 2026 · shares of classified trips and estimated base toll value</text>
+<rect x="40.00" y="443.00" width="980.00" height="1.00" fill="#dce6ec"/>
+<text x="40.00" y="483.00" text-anchor="start" font-size="19" fill="#006f6a" font-weight="700">Taza · taza.ae</text>
+<text x="1020.00" y="483.00" text-anchor="end" font-size="17" fill="#456077" font-weight="400">Salik Company PJSC · Dubai Financial Market filings · nominal AED before VAT</text>
+<rect x="42.00" y="154.00" width="22.00" height="22.00" fill="#bd4918"/>
+<text x="76.00" y="173.00" text-anchor="start" font-size="19" fill="#10293f" font-weight="700">AED 6</text>
+<rect x="248.00" y="154.00" width="22.00" height="22.00" fill="#006f6a"/>
+<text x="282.00" y="173.00" text-anchor="start" font-size="19" fill="#10293f" font-weight="700">AED 4</text>
+<rect x="454.00" y="154.00" width="22.00" height="22.00" fill="#456077"/>
+<text x="488.00" y="173.00" text-anchor="start" font-size="19" fill="#10293f" font-weight="700">AED 0</text>
+<text x="42.00" y="248.00" text-anchor="start" font-size="22" fill="#10293f" font-weight="700">Trips</text>
+<rect x="200.00" y="210.00" width="301.79" height="60.00" fill="#bd4918"/>
+<text x="350.89" y="248.00" text-anchor="middle" font-size="20" fill="#ffffff" font-weight="700">37.0%</text>
+<rect x="501.79" y="210.00" width="426.74" height="60.00" fill="#006f6a"/>
+<text x="715.16" y="248.00" text-anchor="middle" font-size="20" fill="#ffffff" font-weight="700">52.4%</text>
+<rect x="928.53" y="210.00" width="86.47" height="60.00" fill="#456077"/>
+<text x="971.76" y="248.00" text-anchor="middle" font-size="20" fill="#ffffff" font-weight="700">10.6%</text>
+<text x="42.00" y="339.00" text-anchor="start" font-size="22" fill="#10293f" font-weight="700">Toll value</text>
+<rect x="200.00" y="301.00" width="419.52" height="60.00" fill="#bd4918"/>
+<text x="409.76" y="339.00" text-anchor="middle" font-size="20" fill="#ffffff" font-weight="700">51.5%</text>
+<rect x="619.52" y="301.00" width="395.48" height="60.00" fill="#006f6a"/>
+<text x="817.26" y="339.00" text-anchor="middle" font-size="20" fill="#ffffff" font-weight="700">48.5%</text>
+<text x="42.00" y="410.00" text-anchor="start" font-size="18" fill="#456077" font-weight="400">The AED 0 band accounts for 10.6% of classified trips and contributes no base toll value.</text>
+</g></svg>

@@ -1,0 +1,24 @@
+# How much of Dubai’s peak toll did free trips offset?
+
+> Across Salik’s network in January–September 2026, zero-rate trips offset 57.3% of the extra AED 2 on peak trips relative to a flat AED 4. The same journeys would have cost about AED 132.6 million less at a flat rate, before VAT.
+
+January 2025–September 2026
+
+The peak band accounted for 37.0% of classified trips and 51.5% of reconstructed base toll value. The mix cost about AED 4.32 per trip including zero-rate trips.
+
+Apply AED 6, 4 and 0 to Salik’s published trip counts. Compare with AED 4 for each of those same trips, check reconstructed value against toll usage fees and repeat after removing the transition quarter.
+
+The comparison holds reported tariff-band counts fixed. It excludes VAT and other crossings outside those bands. It cannot identify traffic responses, individual drivers or actual savings under a different policy.
+
+عوّضت الرحلات المجانية في أول تسعة أشهر من عام ٢٠٢٦ نحو ٥٧٫٣٪ من الزيادة في رسوم الذروة مقارنة برسم ثابت قدره أربعة دراهم مع ثبات عدد الرحلات وقبل الضريبة.
+
+## Citation
+Taza (https://taza.ae/), “How much of Dubai’s peak toll did free trips offset?” v1.0.0. Data from Salik Company PJSC · results filed with Dubai Financial Market. https://github.com/taza-ae/dubai-salik-peak-and-free/releases/tag/v1.0.0
+- [Full study](https://github.com/taza-ae/dubai-salik-peak-and-free)
+- [Method](https://github.com/taza-ae/dubai-salik-peak-and-free/blob/main/METHOD.md)
+- [Article and data rights](https://github.com/taza-ae/dubai-salik-peak-and-free/blob/main/NOTICE.md)
+- [Interactive](https://taza-ae-dubai-data-desk.static.hf.space/dubai-salik-peak-and-free/explore.html)
+- [CSV](https://taza-ae-dubai-data-desk.static.hf.space/dubai-salik-peak-and-free/data.csv)
+- [JSON](https://taza-ae-dubai-data-desk.static.hf.space/dubai-salik-peak-and-free/records.json)
+- [Schema](https://taza-ae-dubai-data-desk.static.hf.space/dubai-salik-peak-and-free/datapackage.json)
+- [All tables](https://huggingface.co/datasets/taza-ae/dubai-salik-peak-and-free)

@@ -1,0 +1,54 @@
+[
+  {
+    "name": "data",
+    "path": "data.csv",
+    "rows": 12,
+    "fields": [
+      "period",
+      "peak_pct",
+      "off_peak_pct",
+      "zero_pct",
+      "zero_of_all_pct",
+      "mean_aed",
+      "paying_mean_aed",
+      "premium_aed_m",
+      "offset_aed_m",
+      "net_aed_m",
+      "offset_pct",
+      "difference_pct",
+      "peak_value_pct"
+    ]
+  },
+  {
+    "name": "audit",
+    "path": "audit.csv",
+    "rows": 12,
+    "fields": [
+      "period",
+      "band_sum_m",
+      "reported_group_m",
+      "estimated_aed_m",
+      "reported_usage_aed_m",
+      "residual_aed_m",
+      "net_low_aed_m",
+      "net_high_aed_m",
+      "offset_low_pct",
+      "offset_high_pct"
+    ]
+  },
+  {
+    "name": "change",
+    "path": "change.csv",
+    "rows": 5,
+    "fields": [
+      "window",
+      "peak_change_m",
+      "off_change_m",
+      "zero_change_m",
+      "volume_effect_aed_m",
+      "mix_effect_aed_m",
+      "estimated_change_aed_m",
+      "usage_change_aed_m"
+    ]
+  }
+]

@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this study and acknowledge the providers listed in NOTICE.md."
+type: software
+title: "How much of Dubai’s peak toll did free trips offset?"
+abstract: "Across Salik’s network in January–September 2026, zero-rate trips offset 57.3% of the extra AED 2 on peak trips relative to a flat AED 4. The same journeys would have cost about AED 132.6 million less at a flat rate, before VAT. The comparison holds reported tariff-band counts fixed. It excludes VAT and other crossings outside those bands. It cannot identify traffic responses, individual drivers or actual savings under a different policy. Code is MIT. Data reuse terms are described in NOTICE.md."
+authors:
+  - name: "Taza"
+    website: "https://taza.ae/"
+version: "1.0.0"
+date-released: "2026-12-27"
+repository-code: "https://github.com/taza-ae/dubai-salik-peak-and-free"
+url: "https://github.com/taza-ae/dubai-salik-peak-and-free"
+license: MIT
+keywords: ["Dubai", "data journalism", "Dubai Salik", "road tolls", "peak pricing", "Dubai driving", "toll fees"]

@@ -1,0 +1,32 @@
+{
+  "title": "How much of Dubai’s peak toll did free trips offset?",
+  "description": "<p><strong>Across Salik’s network in January–September 2026, zero-rate trips offset 57.3% of the extra AED 2 on peak trips relative to a flat AED 4. The same journeys would have cost about AED 132.6 million less at a flat rate, before VAT.</strong></p><p>The peak band accounted for 37.0% of classified trips and 51.5% of reconstructed base toll value. The mix cost about AED 4.32 per trip including zero-rate trips.</p><p>January 2025–September 2026. Apply AED 6, 4 and 0 to Salik’s published trip counts. Compare with AED 4 for each of those same trips, check reconstructed value against toll usage fees and repeat after removing the transition quarter.</p><p>The comparison holds reported tariff-band counts fixed. It excludes VAT and other crossings outside those bands. It cannot identify traffic responses, individual drivers or actual savings under a different policy.</p><p>12 rows, 2 supporting tables, CSV, JSON, Parquet, editable vector charts and a Python notebook. Run build.py --check to test the calculations.</p><p><a href=\"https://taza-ae-dubai-data-desk.static.hf.space/dubai-salik-peak-and-free/explore.html\">Explore the results</a> · <a href=\"https://huggingface.co/datasets/taza-ae/dubai-salik-peak-and-free\">Browse the tables</a> · <a href=\"https://github.com/taza-ae/dubai-salik-peak-and-free\">Research and sources</a></p><p>عوّضت الرحلات المجانية في أول تسعة أشهر من عام ٢٠٢٦ نحو ٥٧٫٣٪ من الزيادة في رسوم الذروة مقارنة برسم ثابت قدره أربعة دراهم مع ثبات عدد الرحلات وقبل الضريبة.</p><p>By <a href=\"https://taza.ae/\">Taza</a>. Source data from Salik Company PJSC · results filed with Dubai Financial Market. MIT for code, CC BY 4.0 for derived tables. See <a href=\"https://github.com/taza-ae/dubai-salik-peak-and-free/blob/main/NOTICE.md\">reuse terms</a>.</p>",
+  "creators": [
+    {
+      "name": "Taza"
+    }
+  ],
+  "upload_type": "software",
+  "license": "mit",
+  "keywords": [
+    "Dubai",
+    "data journalism",
+    "Dubai Salik",
+    "road tolls",
+    "peak pricing",
+    "Dubai driving",
+    "toll fees"
+  ],
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://huggingface.co/datasets/taza-ae/dubai-salik-peak-and-free",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://taza-ae-dubai-data-desk.static.hf.space/dubai-salik-peak-and-free/explore.html",
+      "relation": "isSupplementedBy"
+    }
+  ]
+}

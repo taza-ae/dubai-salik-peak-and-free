@@ -1,0 +1,107 @@
+{
+  "name": "dubai-salik-peak-and-free",
+  "title": "How much of Dubai’s peak toll did free trips offset?",
+  "description": "Across Salik’s network in January–September 2026, zero-rate trips offset 57.3% of the extra AED 2 on peak trips relative to a flat AED 4. The same journeys would have cost about AED 132.6 million less at a flat rate, before VAT. The comparison holds reported tariff-band counts fixed. It excludes VAT and other crossings outside those bands. It cannot identify traffic responses, individual drivers or actual savings under a different policy.",
+  "homepage": "https://github.com/taza-ae/dubai-salik-peak-and-free",
+  "version": "1.0.0",
+  "contributors": [
+    {
+      "title": "Taza",
+      "role": "author",
+      "path": "https://taza.ae/"
+    }
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "CC BY 4.0",
+      "path": "https://github.com/taza-ae/dubai-salik-peak-and-free/blob/main/NOTICE.md"
+    }
+  ],
+  "resources": [
+    {
+      "name": "data",
+      "path": "data.csv",
+      "format": "csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "period",
+            "type": "string",
+            "description": "Period label, including overlapping subtotals"
+          },
+          {
+            "name": "peak_pct",
+            "type": "number",
+            "description": "AED 6 share of the three bands in percent"
+          },
+          {
+            "name": "off_peak_pct",
+            "type": "number",
+            "description": "AED 4 share of the three bands in percent"
+          },
+          {
+            "name": "zero_pct",
+            "type": "number",
+            "description": "AED 0 share of the three bands in percent"
+          },
+          {
+            "name": "zero_of_all_pct",
+            "type": "number",
+            "description": "AED 0 trips divided by all trips in percent"
+          },
+          {
+            "name": "mean_aed",
+            "type": "number",
+            "description": "Mean base toll including AED 0"
+          },
+          {
+            "name": "paying_mean_aed",
+            "type": "number",
+            "description": "Mean base toll for positive tariffs"
+          },
+          {
+            "name": "premium_aed_m",
+            "type": "number",
+            "description": "AED 2 times peak trips in millions"
+          },
+          {
+            "name": "offset_aed_m",
+            "type": "number",
+            "description": "AED 4 times zero-rate trips in millions"
+          },
+          {
+            "name": "net_aed_m",
+            "type": "number",
+            "description": "Difference from a flat AED 4 in millions"
+          },
+          {
+            "name": "offset_pct",
+            "type": "number",
+            "description": "Share of peak premium offset, percent"
+          },
+          {
+            "name": "difference_pct",
+            "type": "number",
+            "description": "Net difference as percent of flat-rate total"
+          },
+          {
+            "name": "peak_value_pct",
+            "type": "number",
+            "description": "AED 6 share of reconstructed toll value in percent"
+          }
+        ]
+      }
+    },
+    {
+      "name": "audit",
+      "path": "audit.csv",
+      "format": "csv"
+    },
+    {
+      "name": "change",
+      "path": "change.csv",
+      "format": "csv"
+    }
+  ]
+}
