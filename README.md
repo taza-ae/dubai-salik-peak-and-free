@@ -1,8 +1,8 @@
-<p align="center"><a href="https://taza.ae/open-data/?utm_source=github&utm_medium=referral&utm_campaign=dubai-salik-peak-and-free&utm_content=cover"><img src="cover.jpg" alt="Across Salik’s network in January–September 2026, zero-rate trips offset 57.3% of the extra AED 2 on peak trips relative to a flat AED 4. The same journeys would have cost about AED 132.6 million less at a flat rate, before VAT." width="100%"></a></p>
+<p align="center"><a href="https://taza.ae/research/studies/dubai-salik-peak-and-free/?utm_source=github&utm_medium=referral&utm_campaign=dubai-salik-peak-and-free&utm_content=cover"><img src="cover.jpg" alt="Across Salik’s network in January–September 2026, zero-rate trips offset 57.3% of the extra AED 2 on peak trips relative to a flat AED 4. The same journeys would have cost about AED 132.6 million less at a flat rate, before VAT." width="100%"></a></p>
 
 # How much of Dubai’s peak toll did free trips offset?
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25669649.svg)](https://doi.org/10.5281/zenodo.25669649) &nbsp; **January 2025–September 2026** · [Taza Research](https://taza.ae/open-data/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25669649.svg)](https://doi.org/10.5281/zenodo.25669649) &nbsp; **January 2025–September 2026** · [Read the study on Taza](https://taza.ae/research/studies/dubai-salik-peak-and-free/) · [Research library](https://taza.ae/research/studies/)
 
 **[Try the interactive comparison](https://taza-ae-dubai-data-desk.static.hf.space/dubai-salik-peak-and-free/explore.html)** · [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-salik-peak-and-free) · [Notebook](study.ipynb) · [Source CSV](data.csv) · [Method](METHOD.md) · [العربية](#بالعربية)
 
