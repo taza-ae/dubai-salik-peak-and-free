@@ -4,7 +4,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25669649.svg)](https://doi.org/10.5281/zenodo.25669649) &nbsp; **January 2025–September 2026** · [Read the study on Taza](https://taza.ae/research/studies/dubai-salik-peak-and-free/) · [Research library](https://taza.ae/research/studies/)
 
-**[Try the interactive comparison](https://taza-ae-dubai-data-desk.static.hf.space/dubai-salik-peak-and-free/explore.html)** · [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-salik-peak-and-free) · [Notebook](study.ipynb) · [Source CSV](data.csv) · [Method](METHOD.md) · [العربية](#بالعربية)
+**[Try the interactive comparison](https://taza.ae/research/desk/dubai-salik-peak-and-free/explore.html)** · [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-salik-peak-and-free) · [Notebook](study.ipynb) · [Source CSV](data.csv) · [Method](METHOD.md) · [العربية](#بالعربية)
 
 For every AED 100 that peak tolls added to the price of driving through Dubai’s Salik gates, **zero-rate trips took about AED 57 back off**. The figure was almost identical in the first nine months of 2025 and 2026, even as the number of trips in the three tariff bands fell by more than 50 million.
 
@@ -124,10 +124,11 @@ Run `python3 build.py --check` from the extracted folder. [METHOD.md](METHOD.md)
 [Download the story metadata](story.json) for the key result, scope, limitations and attribution. Use the following HTML to publish a chart with a credit and a link to the interactive version.
 
 ```html
-<iframe title="How much of Dubai’s peak toll did free trips offset?" src="https://taza-ae-dubai-data-desk.static.hf.space/dubai-salik-peak-and-free/embed.html" width="100%" height="720" loading="lazy" style="border:0"></iframe>
+<iframe title="How much of Dubai’s peak toll did free trips offset?" src="https://taza.ae/research/desk/dubai-salik-peak-and-free/embed.html" width="100%" height="720" loading="lazy" referrerpolicy="no-referrer" style="border:0"></iframe>
+<p>Source · <a href="https://taza.ae/research/studies/dubai-salik-peak-and-free/">Taza Research (taza.ae)</a> · How much of Dubai’s peak toll did free trips offset?<br>Data from Salik Company PJSC · results filed with Dubai Financial Market.</p>
 ```
 
-> Taza (https://taza.ae/), “How much of Dubai’s peak toll did free trips offset?” v1.0.0. Data from Salik Company PJSC · results filed with Dubai Financial Market. https://doi.org/10.5281/zenodo.25669649
+> [Taza Research (taza.ae)](https://taza.ae/research/studies/dubai-salik-peak-and-free/), “How much of Dubai’s peak toll did free trips offset?” v1.0.0. Data from Salik Company PJSC · results filed with Dubai Financial Market. https://doi.org/10.5281/zenodo.25669649
 
 [Data and artwork terms](NOTICE.md) · [Software licence](LICENSE) · [Citation](CITATION.cff) · [File checksums](SHA256SUMS)
 
